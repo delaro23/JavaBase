@@ -1,0 +1,12 @@
+target/
+bin
+.settings/
+.metadata/
+.project
+.classpath
+.tern-project
+.idea
+*.iml
+PrivateTools/.vscode/
+.vscode/
+PrivateTools/effective-pom.xml
