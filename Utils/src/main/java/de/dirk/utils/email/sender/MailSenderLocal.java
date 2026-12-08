@@ -19,6 +19,6 @@ public class MailSenderLocal extends MailSender {
 
   @Override
   protected String getSmtpPort() {
-    return "25";
+    return "587";
   }
 }
