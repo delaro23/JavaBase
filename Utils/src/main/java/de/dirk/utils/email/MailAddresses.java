@@ -1,7 +1,7 @@
 package de.dirk.utils.email;
 
 public class MailAddresses {
-    private static String dirkLocal = "dirk@local";
+    private static String dirkLocal = "dirk@local.de";
 
     private static String delaro23 = "delaro23@googlemail.com";
     private static String lea = "leaschultze@gmx.de";
